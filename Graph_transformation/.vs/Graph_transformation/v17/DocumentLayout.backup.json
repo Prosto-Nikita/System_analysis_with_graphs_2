@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Graph_transformation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|C:\\Users\\user\\source\\repos\\Graph_transformation\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|solutionrelative:test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|solutionrelative:GraphT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3D57B16B-787B-4A79-9C1F-8072A627D3A6}|Graph_transformation.vcxproj|solutionrelative:GraphT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1604131935:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GraphT.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.h",
+              "RelativeDocumentMoniker": "GraphT.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.h",
+              "RelativeToolTip": "GraphT.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-21T18:30:34.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GraphT.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.cpp",
+              "RelativeDocumentMoniker": "GraphT.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Graph_transformation\\GraphT.cpp",
+              "RelativeToolTip": "GraphT.cpp",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T19:28:37.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Graph_transformation\\test.cpp",
+              "RelativeDocumentMoniker": "test.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Graph_transformation\\test.cpp",
+              "RelativeToolTip": "test.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T19:26:55.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
